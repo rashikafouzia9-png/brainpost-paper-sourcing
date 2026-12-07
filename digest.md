@@ -1,52 +1,52 @@
-# Brain Post — Paper Digest (2026-11-30)
+# Brain Post — Paper Digest (2026-12-07)
 
 Covers the last 30 days.
 ## AI & Computational Neuroscience  
 *Writer: Rashika Elahi*
 
-- **Deep-learning-assisted brain contouring and serial neurocognitive monitoring in head and neck cancer survivorship: a prospective study**
-  - Kim S, Schofield E, Simeth J et al. — *Clinical and translational radiation oncology*, 2026 Nov
-  - https://pubmed.ncbi.nlm.nih.gov/42662372/
+- **External validation and cross-source stress testing of deep learning brain MRI classification using a Bangladeshi development dataset**
+  - Das S, Kundu S, Patra S et al. — *PloS one*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43123821/
 
 ## Clinical Neuroscience  
 *Writer: Writer 2*
 
-- **Dentate nucleus deep brain stimulation evokes fronto-central cortical potentials linked to upper limb recovery after stroke**
-  - Henao DL, Escobar D, Machado AG et al. — *Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics*, 2026 Nov 28
-  - https://pubmed.ncbi.nlm.nih.gov/43111011/
-- **Combined high-frequency rTMS over the non-lesional hemisphere and rPMS for severe upper limb hemiparesis in chronic stroke: an OPEN-label case series**
-  - Yoshida K, Kinoshita S, Suzuki S et al. — *Journal of rehabilitation medicine*, 2026 Nov 30
-  - https://pubmed.ncbi.nlm.nih.gov/43109074/
-- **Identifying Habit Cues to Prevent Falls: Secondary Analysis From Falls After Stroke Trial**
-  - Clemson L, Gardner B, Dean CM et al. — *OTJR : occupation, participation and health*, 2026 Nov 26
-  - https://pubmed.ncbi.nlm.nih.gov/43099783/
-- **Exercise-Mimetic Irisin Nanoplatforms Orchestrate Mitochondrial Integrity and Neuroinflammatory Modulation in Cerebral Ischemic-Reperfusion Injury**
-  - Wang F, Liu J, Yang Z et al. — *Small (Weinheim an der Bergstrasse, Germany)*, 2026 Nov 26
-  - https://pubmed.ncbi.nlm.nih.gov/43097535/
-- **Adverse Events Reported with Vivistim Paired Vagus Nerve Stimulation: A Postmarketing Database Analysis**
-  - Ganisetti D, Gopannagari STR, Velugoti LSDR — *Medical devices (Auckland, N.Z.)*, 2026
-  - https://pubmed.ncbi.nlm.nih.gov/43095581/
-- **The future of stroke care in Egypt: a recovery-oriented perspective from acute reperfusion to long-term rehabilitation**
-  - Mourad HS, Shehata MSA, Abdelalim A — *Frontiers in pharmacology*, 2026
-  - https://pubmed.ncbi.nlm.nih.gov/43095361/
-- **Longitudinal interaction between emotional regulation difficulties and psychological distress in stroke patients and their spouses during rehabilitation and nursing implications**
-  - Li F, Mao Y, Huang C — *Frontiers in psychiatry*, 2026
-  - https://pubmed.ncbi.nlm.nih.gov/43094717/
-- **Psychometric Properties of the Lithuanian Version of the Canadian Occupational Performance Measure in Individuals After Stroke**
-  - Endzelytė E, Petruševičienė D, Kubilius R et al. — *Medicina (Kaunas, Lithuania)*, 2026 Nov 7
-  - https://pubmed.ncbi.nlm.nih.gov/43091571/
-- **Meaningful Data When Exercising in XR: Involving Stroke Patients and Rehabilitation Professionals in the Design of a Platform for Home Exercise Monitoring**
-  - Heuvel RVD, Bulle-Smid L, Balk J et al. — *Journal of clinical medicine*, 2026 Nov 11
-  - https://pubmed.ncbi.nlm.nih.gov/43090851/
-- **Proprioception and Sensorimotor Control After Stroke: A Systematic Review of Non-Invasive Peripheral Neuromodulation and Neurorehabilitation Technologies**
-  - Gavilanes-Carrión JJ, Rocon de Lima E, Lora-Millán JS et al. — *Brain sciences*, 2026 Nov 18
-  - https://pubmed.ncbi.nlm.nih.gov/43088379/
-- **Immediate Cortical Activation Characteristics During Mirror Tasks in Stroke Patients: A Functional Near-Infrared Spectroscopy Study**
-  - Zhu J, Xia Y, Zhu H et al. — *Brain sciences*, 2026 Nov 7
-  - https://pubmed.ncbi.nlm.nih.gov/43088337/
-- **Effects of Low-Frequency Magnetic Field Stimulation on Functional Recovery After Stroke: A Comparative Study of Head and Pelvic Applications**
-  - Marchewka R, Trzmiel T, Górecka M et al. — *Brain sciences*, 2026 Nov 6
-  - https://pubmed.ncbi.nlm.nih.gov/43088334/
+- **Beyond Motor Recovery: Is Upper Limb Apraxia the Missing Piece in Stroke Rehabilitation?**
+  - Durai RET, Brammatha A, Selvaeswaran R — *Annals of Indian Academy of Neurology*, 2026 Dec 2
+  - https://pubmed.ncbi.nlm.nih.gov/43146672/
+- **Comment on: Bilateral transcutaneous auricular nerve stimulation promotes motor function recovery after stroke: a randomized controlled trial**
+  - Yan J, Ding H, Tao P et al. — *Therapeutic advances in neurological disorders*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43143867/
+- **Upper limb weakness early post-stroke: A changing clinical profile**
+  - Dalton EJ, Churilov L, Campbell BC et al. — *Clinical rehabilitation*, 2026 Dec 5
+  - https://pubmed.ncbi.nlm.nih.gov/43142201/
+- **From network biomarkers to closed-loop control in post-stroke rehabilitation**
+  - Han Q, Cui LY — *Frontiers in systems neuroscience*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43141185/
+- **Volitional control of neural dynamics supported by brain state-informed task initiation**
+  - Katayama Y, Iwama S, Ushiba J — *The Journal of neuroscience : the official journal of the Society for Neuroscience*, 2026 Dec 4
+  - https://pubmed.ncbi.nlm.nih.gov/43139649/
+- **Motivational precision: a decision-oriented approach to low rehabilitation engagement after stroke**
+  - Fernandes JB, Sarmati V — *Frontiers in medicine*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43135041/
+- **An updated open-source, large dataset of T1-weighted stroke brain MRIs and lesion segmentation masks**
+  - Chakraborty S, Khan MH, de la Rosa E et al. — *medRxiv : the preprint server for health sciences*, 2026 Nov 27
+  - https://pubmed.ncbi.nlm.nih.gov/43134389/
+- **Rational selection of preclinical models for drug-resistant epilepsy in the era of translational neuroscience**
+  - Tonk M, Tanisha, Singh I et al. — *Epilepsy & behavior : E&B*, 2026 Dec 3
+  - https://pubmed.ncbi.nlm.nih.gov/43131602/
+- **Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review**
+  - Albasri R, Cox C, Barr L et al. — *Topics in stroke rehabilitation*, 2026 Dec 3
+  - https://pubmed.ncbi.nlm.nih.gov/43131131/
+- **Progress and challenges of transcranial direct current stimulation in stroke neurorehabilitation**
+  - Jia W, Ma X — *Frontiers in stroke*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43129372/
+- **Task-specific sensorimotor rhythm dynamics during action observation in chronic stroke and healthy adults**
+  - Romano P, Pournajaf S, Buscarini L et al. — *Frontiers in human neuroscience*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43128787/
+- **Modifiable rehabilitation-process factors associated with functional gains in activities of daily living after stroke: the roles of pain and rehabilitation**
+  - Liao X, Li Q, Zhan S — *Frontiers in stroke*, 2026
+  - https://pubmed.ncbi.nlm.nih.gov/43128535/
 
 ## Cognitive & Behavioral Neuroscience  
 *Writer: Writer 3*
@@ -61,57 +61,54 @@ Covers the last 30 days.
   - Gonçalves FL, Uchoa AE, Resmim CM et al. — *Behavioural processes*, 2026 Nov 13
   - https://pubmed.ncbi.nlm.nih.gov/43025475/
 - **Advancing behavioral neuroscience: New tools and techniques for measuring behavior**
-  - Casarrubea M, Di Giovanni G — *Journal of neuroscience methods*, 2026 Nov 7
+  - Casarrubea M, Di Giovanni G — *Journal of neuroscience methods*, 2027 Feb
   - https://pubmed.ncbi.nlm.nih.gov/42998678/
-- **From Aspiration to Accountability: Human Rights-Based Care and Support for Older Persons at the UN Convention Moment**
-  - Rabheru K, Jeste DV, Reynolds CF 3rd — *The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry*, 2026 Nov 2
-  - https://pubmed.ncbi.nlm.nih.gov/42934051/
+- **Requirements-driven automation of a social home-cage access-control system for rat cognitive testing**
+  - Andreasyan A, Bos JJ, Meng X et al. — *Journal of neuroscience methods*, 2026 Dec
+  - https://pubmed.ncbi.nlm.nih.gov/42586444/
 
 ## Molecular & Cellular Neuroscience  
 *Writer: Writer 4*
 
-- **Conductive hydrogel fiber with sustained softness as biomimetic matrix and electromagnetic induction microcoil for wireless electrical stimulation to promote neural regeneration**
-  - Tian Y, Huang X, Liu Y et al. — *Biomaterials*, 2026 Nov 26
-  - https://pubmed.ncbi.nlm.nih.gov/43111159/
-- **Tracking long-term natural changes in putative hippocampal excitatory to inhibitory synapses from spikes**
-  - Ren N, Mankili A, Stevenson IH — *Neuroscience*, 2026 Nov 28
-  - https://pubmed.ncbi.nlm.nih.gov/43110151/
-- **Targeting the LDHA-lactate axis attenuates sleep deprivation-associated neuronal dysfunction**
-  - Li M, Jiang S, Yue J et al. — *Pharmacological research*, 2026 Nov 28
-  - https://pubmed.ncbi.nlm.nih.gov/43110071/
-- **Sleep deprivation enhances fear memory via sexually dimorphic disruption of microglial synaptic phagocytosis**
-  - Meng J, Huang R, Cao J et al. — *Brain, behavior, and immunity*, 2026 Nov 29
-  - https://pubmed.ncbi.nlm.nih.gov/43110005/
-- **Mmp2/9-dependent extracellular matrix remodeling drives stress-induced depression-like behaviors: therapeutic effects of bufotenidine via Mmp2/9 inhibition**
-  - Xie X, Chen Z, He C et al. — *Brain, behavior, and immunity*, 2026 Nov 30
-  - https://pubmed.ncbi.nlm.nih.gov/43110003/
-- **Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise-Robust Neuromorphic Motion Inference**
-  - Kim M, Moon JH, Kim S et al. — *Advanced materials (Deerfield Beach, Fla.)*, 2026 Nov 30
-  - https://pubmed.ncbi.nlm.nih.gov/43109665/
-- **Coupling Donor-Acceptor Effect and Redox-Active Chromophore to Enhance Synaptic Plasticity in Single-Component Metalloporphyrin-Based Memristors**
-  - Liu HY, Du YJ, Zhang M et al. — *Small (Weinheim an der Bergstrasse, Germany)*, 2026 Nov 29
-  - https://pubmed.ncbi.nlm.nih.gov/43108390/
-- **A Biomimetic Nanomedicine Targeting the Heart-Brain Axis for Antidepressant Therapy**
-  - Gao X, Yang R, Zhang P et al. — *Advanced science (Weinheim, Baden-Wurttemberg, Germany)*, 2026 Nov 29
-  - https://pubmed.ncbi.nlm.nih.gov/43107792/
-- **Preliminary Evidence for the Effect of Interferon on Metabotropic Glutamate Receptor Activity in the Vestibular Epithelium**
-  - Ryzhova IV, Vershinina EA, Tobias TV — *Frontiers in bioscience (Landmark edition)*, 2026 Nov 13
-  - https://pubmed.ncbi.nlm.nih.gov/43107745/
-- **The Endocannabinoid System in Aging: Physiological Changes and Therapeutic Opportunities**
-  - Kovalchuk I — *Frontiers in bioscience (Landmark edition)*, 2026 Nov 16
-  - https://pubmed.ncbi.nlm.nih.gov/43107738/
-- **RNA m6A Modifications in Glioma: mechanisms and therapeutic implications**
-  - Bi H, Sun M, Ma Q et al. — *The International journal of neuroscience*, 2026 Nov 29
-  - https://pubmed.ncbi.nlm.nih.gov/43107507/
-- **Neuroimmune and synaptic gene expression alterations following postnatal immune activation in Nrg1 transmembrane domain heterozygous mutant (Nrg1 TM HET) mouse**
-  - Ajmone-Cat MA, Marino MI, Ciano Albanese N et al. — *Brain, behavior, & immunity - health*, 2026 Dec
-  - https://pubmed.ncbi.nlm.nih.gov/43107344/
-- **Chronic unpredictable stress induces negative cognitive bias in rats with sex-specific changes in neurogenesis and functional connectivity**
-  - Namchuk, A. B.; Hodges, T.; McGovern, A.; Galea, L. — *bioRxiv (preprint)*, 2026-10-31
-  - https://doi.org/10.64898/2026.10.29.762765
-- **Mitochondrial genome editing reveals the impact of complex I heteroplasmic variants on human neurogenesis**
-  - Tolle, I.; Fiorini, C.; Dobner, J.; Zink, A.; Pasti, A. P.; Balmaceda, V.; Tschuschke, F.; Herebian, D.; Mayatepek, E.; Bottani, E.; Lisowski, P.; Carelli, V.; Rossi, A.; Prigione, A. — *bioRxiv (preprint)*, 2026-10-31
-  - https://doi.org/10.64898/2026.10.28.762518
-- **EigenBrain maps cortical molecular architecture from functional, geometric, and structural eigenmodes**
-  - Wan, B.; Du, P.; Ferrari, A.; Saberi, A.; John, A.; Yan, J.; Liu, X.; Hansen, J. Y.; Liu, Z.-Q.; Hong, S.-J.; Carruzzo, F.; Kaliuzhna, M.; Geffen, T.; Katthagen, T.; Misic, B.; Thompson, P. M.; Van De Ville, D.; Margulies, D. S.; Warrier, V.; Bethlehem, R. A. I.; Schlagenhauf, F.; Kaiser, S.; Bernhardt, B.; Valk, S. L.; Kirschner, M. — *bioRxiv (preprint)*, 2026-11-02
-  - https://doi.org/10.64898/2026.10.27.758642
+- **Pressure-Coupled Optical Synapse Enabled by Ferroelectric Polymer Bulk-Heterojunction Phototransistor for Sensory-Adaptive Reservoir Computing**
+  - Park S, Lee K, Kim W et al. — *Advanced materials (Deerfield Beach, Fla.)*, 2026 Dec 7
+  - https://pubmed.ncbi.nlm.nih.gov/43147068/
+- **Attojoule-Level Zwitterionic Hydrogel-Gated Transistors for Multimodal Visual-Tactile Neuromorphic Perception**
+  - Jing Z, Song X, Wang Z et al. — *ACS nano*, 2026 Dec 7
+  - https://pubmed.ncbi.nlm.nih.gov/43146724/
+- **Astrocytic Mitochondria in Astrocyte-Neuron Communication: Mechanisms and Therapeutic Opportunities**
+  - Kim J, Hong Y, Kwon KJ et al. — *Biomolecules & therapeutics*, 2026 Dec 7
+  - https://pubmed.ncbi.nlm.nih.gov/43145532/
+- **Nlgn1 upregulation parallels neurite outgrowth during Ascl1/Atoh1-mediated reprogramming of mouse Müller cells into RGC-like cells**
+  - Qin M, Tan Y, Xie X et al. — *Brain research*, 2026 Dec 6
+  - https://pubmed.ncbi.nlm.nih.gov/43144795/
+- **Sex-dependent effects of MIF-CD74 antagonism on neurobehavioral impairments, immune activation, and neuropathology in a mouse model of post-traumatic epilepsy**
+  - Iannucci J, Fillip E, Li Y et al. — *Experimental neurology*, 2026 Dec 6
+  - https://pubmed.ncbi.nlm.nih.gov/43144790/
+- **Neuroligin 1 in the Prelimbic Cortex Regulates Cocaine-Associated Reward Memory**
+  - Chen Y, Huang S, Zhang X et al. — *Neuropharmacology*, 2026 Dec 6
+  - https://pubmed.ncbi.nlm.nih.gov/43144751/
+- **Multifunctional MoO(x)-Based Volatile Memristor with Tunable Relaxation Dynamics Enabling Artificial Nociception and Neuromorphic Computing**
+  - Dsouza A, Nath VG, Ding B et al. — *Small (Weinheim an der Bergstrasse, Germany)*, 2026 Dec 6
+  - https://pubmed.ncbi.nlm.nih.gov/43144560/
+- **Anti-freezing and conductive P3HT/LiCl/GelMA hydrogels offering photoelectric stimulation to accelerate frostbite repair**
+  - Wang Z, Li J, Zhu Z et al. — *Materials today. Bio*, 2026 Dec
+  - https://pubmed.ncbi.nlm.nih.gov/43143702/
+- **Pubertal maternal co-housing is associated with improved cognitive performance and increased DCX and BDNF expression in the dentate gyrus of adult Kunming mouse offspring**
+  - Yu P, Ji X, Kong Z et al. — *Physiology & behavior*, 2026 Dec 5
+  - https://pubmed.ncbi.nlm.nih.gov/43143318/
+- **Hippocampal PRG-1/GRP75 relieves diabetic neuropathic pain via mitochondria**
+  - Li Y, Liu Y, Song Z et al. — *Brain research bulletin*, 2026 Dec 5
+  - https://pubmed.ncbi.nlm.nih.gov/43143225/
+- **Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function**
+  - Zhu D, Zhang J, Ma X et al. — *Biological psychiatry*, 2026 Dec 5
+  - https://pubmed.ncbi.nlm.nih.gov/43143165/
+- **Peiyuan tongnao capsule remodels Trem2(+) microglia and brain border cells to promote long-term recovery after cerebral ischemia-A multi-omics analysis**
+  - Hu Y, Liu X, Zheng Q et al. — *Journal of ethnopharmacology*, 2026 Dec 5
+  - https://pubmed.ncbi.nlm.nih.gov/43143162/
+- **A Neurocompliant Ionic Conductive Hydrogel Orchestrates Glial and Vascular Remodeling to Mitigate Traumatic Brain Injury**
+  - Okoro, P. D.; Jaberi, R.; Blackburn, S.; Patel, D.; Halasah, N.; Mapa, J.; Shih, M.; Botzbach, R.; Tan, J.; Vullev, V. I.; Liu, H.; Santhakumar, V.; Noshadi, I. — *bioRxiv (preprint)*, 2026-11-09
+  - https://doi.org/10.64898/2026.10.29.762869
+- **Memory traces bias new learning for hippocampal generalization**
+  - Qian, F. K.; Li, G.; Lipshutz, D.; Romani, S.; Magee, J. C. — *bioRxiv (preprint)*, 2026-11-10
+  - https://doi.org/10.1101/2025.11.24.690297
